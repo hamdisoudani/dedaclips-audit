@@ -1,0 +1,70 @@
+{
+  "episode": "ep20_mercedes_hot_engine",
+  "title_candidate": "Legal Cold. Faster Hot?",
+  "fps": 24,
+  "social_gates": {
+    "accused_and_defenders": "Mercedes (2026 title winners, Antonelli/Russell) accused by rival engine makers (Ferrari, Audi, Honda) and Verstappen/Red Bull fans.",
+    "unfinished_job": "Viewer must decide the verdict: TAINTED title or rivals JUST SLOW after the June 1 130°C hot test failed to stop Mercedes.",
+    "dm_recipient": "Verstappen fan (explicitly named in final spoken line)."
+  },
+  "voices": {
+    "RIVAL": { "voice": "en-US-GuyNeural", "rate": "+8%", "pitch": "+2Hz" },
+    "MERC":  { "voice": "en-GB-OliverNeural", "rate": "+4%", "pitch": "-1Hz" },
+    "HOST":  { "voice": "en-US-BrianMultilingualNeural", "rate": "+8%", "pitch": "+0Hz" }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "beat1_frame0_accusation",
+      "lines": [
+        { "speaker": "RIVAL", "text": "Your engine literally grows when it gets hot.", "pause_after_ms": 340 },
+        { "speaker": "MERC",  "text": "Relax. It passed your test cold.", "pause_after_ms": 400 }
+      ]
+    },
+    {
+      "shot_id": 2,
+      "name": "beat2_2026_cold_rule",
+      "lines": [
+        { "speaker": "HOST", "text": "That argument just defined the entire 2026 Formula One season.", "pause_after_ms": 300 },
+        { "speaker": "HOST", "text": "New rules cut engine compression down to sixteen-to-one—measured cold, in the garage.", "pause_after_ms": 340 }
+      ]
+    },
+    {
+      "shot_id": 3,
+      "name": "beat3_thermal_allegation",
+      "lines": [
+        { "speaker": "HOST",  "text": "Rivals suspected Mercedes engineered alloys that expanded under race heat—squeezing harder on track than it ever measured cold.", "pause_after_ms": 320 },
+        { "speaker": "RIVAL", "text": "That's basically cheating.", "pause_after_ms": 340 }
+      ]
+    },
+    {
+      "shot_id": 4,
+      "name": "beat4_mercedes_defense",
+      "lines": [
+        { "speaker": "MERC", "text": "No. That's physics. And the FIA called it legal as written.", "pause_after_ms": 420 }
+      ]
+    },
+    {
+      "shot_id": 5,
+      "name": "beat5_june_hot_test",
+      "lines": [
+        { "speaker": "HOST", "text": "Ferrari, Audi, and Honda pushed back hard. So on June first, the FIA added a brand-new 130-degree hot test.", "pause_after_ms": 460 }
+      ]
+    },
+    {
+      "shot_id": 6,
+      "name": "beat6_kept_winning_title",
+      "lines": [
+        { "speaker": "HOST", "text": "And then? Mercedes kept winning anyway—and Kimi Antonelli beat Max Verstappen to the world title.", "pause_after_ms": 480 }
+      ]
+    },
+    {
+      "shot_id": 7,
+      "name": "beat7_verdict_and_dm",
+      "lines": [
+        { "speaker": "HOST", "text": "So pick one: tainted title, or rivals crying because they were slow?", "pause_after_ms": 400 },
+        { "speaker": "HOST", "text": "Send this to a Verstappen fan.", "pause_after_ms": 550 }
+      ]
+    }
+  ]
+}

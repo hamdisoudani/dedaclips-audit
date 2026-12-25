@@ -1,0 +1,173 @@
+{
+  "fps": 24,
+  "totalFrames": 1203,
+  "durationSec": 50.125,
+  "wordCount": 123,
+  "wpm": 147.2,
+  "lufs": -13.9,
+  "lra": 2.4,
+  "truePeakDb": -2.0,
+  "whisperDevice": "cpu",
+  "lines": [
+    {
+      "shot_id": 1,
+      "speaker": "RIVAL",
+      "text": "Your engine literally grows when it gets hot.",
+      "startSec": 0.0,
+      "endSec": 2.06,
+      "pauseAfterMs": 340
+    },
+    {
+      "shot_id": 1,
+      "speaker": "MERC",
+      "text": "Relax. It passed your test cold.",
+      "startSec": 2.4,
+      "endSec": 5.13,
+      "pauseAfterMs": 400
+    },
+    {
+      "shot_id": 2,
+      "speaker": "HOST",
+      "text": "That argument just defined the entire 2026 Formula One season.",
+      "startSec": 5.542,
+      "endSec": 9.602,
+      "pauseAfterMs": 300
+    },
+    {
+      "shot_id": 2,
+      "speaker": "HOST",
+      "text": "New rules cut engine compression down to sixteen-to-one\u2014measured cold, in the garage.",
+      "startSec": 9.902,
+      "endSec": 14.962,
+      "pauseAfterMs": 340
+    },
+    {
+      "shot_id": 3,
+      "speaker": "HOST",
+      "text": "Rivals suspected Mercedes engineered alloys that expanded under race heat\u2014squeezing harder on track than it ever measured cold.",
+      "startSec": 15.292,
+      "endSec": 22.192,
+      "pauseAfterMs": 320
+    },
+    {
+      "shot_id": 3,
+      "speaker": "RIVAL",
+      "text": "That's basically cheating.",
+      "startSec": 22.512,
+      "endSec": 23.772,
+      "pauseAfterMs": 340
+    },
+    {
+      "shot_id": 4,
+      "speaker": "MERC",
+      "text": "No. That's physics. And the FIA called it legal as written.",
+      "startSec": 24.125,
+      "endSec": 28.925,
+      "pauseAfterMs": 420
+    },
+    {
+      "shot_id": 5,
+      "speaker": "HOST",
+      "text": "Ferrari, Audi, and Honda pushed back hard. So on June first, the FIA added a brand-new 130-degree hot test.",
+      "startSec": 29.333,
+      "endSec": 36.823,
+      "pauseAfterMs": 460
+    },
+    {
+      "shot_id": 6,
+      "speaker": "HOST",
+      "text": "And then? Mercedes kept winning anyway\u2014and Kimi Antonelli beat Max Verstappen to the world title.",
+      "startSec": 37.292,
+      "endSec": 43.122,
+      "pauseAfterMs": 480
+    },
+    {
+      "shot_id": 7,
+      "speaker": "HOST",
+      "text": "So pick one: tainted title, or rivals crying because they were slow?",
+      "startSec": 43.583,
+      "endSec": 47.483,
+      "pauseAfterMs": 400
+    },
+    {
+      "shot_id": 7,
+      "speaker": "HOST",
+      "text": "Send this to a Verstappen fan.",
+      "startSec": 47.883,
+      "endSec": 49.593,
+      "pauseAfterMs": 550
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "beat1_frame0_accusation",
+      "startFrame": 0,
+      "endFrame": 133,
+      "durationFrames": 133,
+      "startSec": 0.0,
+      "endSec": 5.5417,
+      "wordCount": 14
+    },
+    {
+      "shot_id": 2,
+      "name": "beat2_2026_cold_rule",
+      "startFrame": 133,
+      "endFrame": 367,
+      "durationFrames": 234,
+      "startSec": 5.5417,
+      "endSec": 15.2917,
+      "wordCount": 23
+    },
+    {
+      "shot_id": 3,
+      "name": "beat3_thermal_allegation",
+      "startFrame": 367,
+      "endFrame": 579,
+      "durationFrames": 212,
+      "startSec": 15.2917,
+      "endSec": 24.125,
+      "wordCount": 22
+    },
+    {
+      "shot_id": 4,
+      "name": "beat4_mercedes_defense",
+      "startFrame": 579,
+      "endFrame": 704,
+      "durationFrames": 125,
+      "startSec": 24.125,
+      "endSec": 29.3333,
+      "wordCount": 11
+    },
+    {
+      "shot_id": 5,
+      "name": "beat5_june_hot_test",
+      "startFrame": 704,
+      "endFrame": 895,
+      "durationFrames": 191,
+      "startSec": 29.3333,
+      "endSec": 37.2917,
+      "wordCount": 19
+    },
+    {
+      "shot_id": 6,
+      "name": "beat6_kept_winning_title",
+      "startFrame": 895,
+      "endFrame": 1046,
+      "durationFrames": 151,
+      "startSec": 37.2917,
+      "endSec": 43.5833,
+      "wordCount": 16
+    },
+    {
+      "shot_id": 7,
+      "name": "beat7_verdict_and_dm",
+      "startFrame": 1046,
+      "endFrame": 1203,
+      "durationFrames": 157,
+      "startSec": 43.5833,
+      "endSec": 50.125,
+      "wordCount": 18
+    }
+  ]
+}
