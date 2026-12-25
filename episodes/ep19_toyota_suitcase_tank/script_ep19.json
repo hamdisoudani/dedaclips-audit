@@ -1,0 +1,73 @@
+{
+  "episode": "ep19_toyota_suitcase_tank",
+  "title_candidate": "Toyota's $10M Suitcase Fuel Tank",
+  "fps": 24,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voice_rate": "+5%",
+  "hook_voice_rate": "+10%",
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "beat1_hook_fuel_trunk",
+      "text": "This $10M Toyota's trunk was its gas tank.",
+      "sfx": "latch_carbon_reveal",
+      "pause_after_ms": 80
+    },
+    {
+      "shot_id": 2,
+      "name": "beat2_aco_suitcase_rule",
+      "text": "To race Le Mans GT1, every car had to fit a regulation suitcase.",
+      "sfx": "leather_thud_caliper",
+      "pause_after_ms": 80
+    },
+    {
+      "shot_id": 3,
+      "name": "beat3_rivals_aero_penalty",
+      "text": "Rivals wasted aerodynamics carving real trunks into their supercars.",
+      "sfx": "wind_tunnel_aero",
+      "pause_after_ms": 85
+    },
+    {
+      "shot_id": 4,
+      "name": "beat4_toyota_zero_trunk",
+      "text": "Toyota built a 200-mile-an-hour prototype with zero trunk space.",
+      "sfx": "v8_turbo_sweep",
+      "pause_after_ms": 85
+    },
+    {
+      "shot_id": 5,
+      "name": "beat5_inspection_day",
+      "text": "On inspection day, officials walked up holding the suitcase—ready to ban them.",
+      "sfx": "hatch_unlatch_hiss",
+      "pause_after_ms": 110
+    },
+    {
+      "shot_id": 6,
+      "name": "beat6_slide_into_fuel_bay",
+      "text": "Engineers opened the empty 90-liter fuel tank—and slid it straight inside.",
+      "sfx": "tank_slide_lock",
+      "pause_after_ms": 110
+    },
+    {
+      "shot_id": 7,
+      "name": "beat7_rulebook_wording_fill",
+      "text": "The rulebook demanded suitcase space. It never said that space couldn't hold gas.",
+      "sfx": "fuel_nozzle_surge",
+      "pause_after_ms": 100
+    },
+    {
+      "shot_id": 8,
+      "name": "beat8_stamped_legal_track",
+      "text": "Stunned officials stamped it legal—and Toyota outran every rival on track.",
+      "sfx": "stamp_and_launch",
+      "pause_after_ms": 120
+    },
+    {
+      "shot_id": 9,
+      "name": "beat9_gt1_killed_punchline",
+      "text": "They killed the entire GT1 class next year—because Toyota packed gasoline instead of clothes.",
+      "sfx": "gavel_sting_tail",
+      "pause_after_ms": 450
+    }
+  ]
+}

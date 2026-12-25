@@ -1,0 +1,76 @@
+{
+  "fps": 24,
+  "totalFrames": 1050,
+  "durationSec": 43.75,
+  "whisperDevice": "cpu",
+  "wordCount": 132,
+  "firstWordStartSec": 0.0,
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "hook_cable_box",
+      "text": "Inside a New Jersey warehouse sits 38 miles of coiled cable in a metal box, and it costs Wall Street billionaires millions.",
+      "sfx": "cable_box_zap",
+      "startFrame": 0,
+      "endFrame": 172,
+      "durationFrames": 172,
+      "startSec": 0.0,
+      "endSec": 7.1667
+    },
+    {
+      "shot_id": 2,
+      "name": "mountain_tunnel_300m",
+      "text": "In 2010, trading firms spent three hundred million dollars blasting tunnels through mountains just to shave three milliseconds off their stock market cables.",
+      "sfx": "mountain_blast",
+      "startFrame": 172,
+      "endFrame": 365,
+      "durationFrames": 193,
+      "startSec": 7.1667,
+      "endSec": 15.2083
+    },
+    {
+      "shot_id": 3,
+      "name": "hft_bot_frontrun",
+      "text": "The second you click buy, ultra fast bots spot your order, race ahead to rival exchanges, grab the shares first, and flip them back higher.",
+      "sfx": "bot_click_whoosh",
+      "startFrame": 365,
+      "endFrame": 531,
+      "durationFrames": 166,
+      "startSec": 15.2083,
+      "endSec": 22.125
+    },
+    {
+      "shot_id": 4,
+      "name": "iex_orange_coil",
+      "text": "So a rebel exchange called IEX coiled 38 miles of cheap orange cable inside one rack, creating a tiny 350 microsecond speed bump.",
+      "sfx": "coil_speedbump",
+      "startFrame": 531,
+      "endFrame": 726,
+      "durationFrames": 195,
+      "startSec": 22.125,
+      "endSec": 30.25
+    },
+    {
+      "shot_id": 5,
+      "name": "wallstreet_vs_sec",
+      "text": "That split second delay broke every front running bot overnight. Furious Wall Street banks begged regulators to ban it, and the SEC approved it anyway.",
+      "sfx": "gavel_approve",
+      "startFrame": 726,
+      "endFrame": 912,
+      "durationFrames": 186,
+      "startSec": 30.25,
+      "endSec": 38.0
+    },
+    {
+      "shot_id": 6,
+      "name": "extension_cord_zinger",
+      "text": "Wall Street spent three hundred million dollars trying to outrun light, and got beaten by a glorified extension cord.",
+      "sfx": "zinger_cord_ding",
+      "startFrame": 912,
+      "endFrame": 1050,
+      "durationFrames": 138,
+      "startSec": 38.0,
+      "endSec": 43.75
+    }
+  ]
+}

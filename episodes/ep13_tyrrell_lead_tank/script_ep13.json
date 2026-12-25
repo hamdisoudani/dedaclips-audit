@@ -1,0 +1,44 @@
+{
+  "episode": "ep13_tyrrell_lead_tank",
+  "title_candidate": "How an F1 Team Hid 140 Pounds of Lead",
+  "fps": 24,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "hook_detroit_paradox",
+      "text": "In 1984, an F1 underdog finished under a second from winning Detroit — until inspectors cut open their water tank and found 140 pounds of lead.",
+      "sfx": "f1_flyby_cut_open_spill"
+    },
+    {
+      "shot_id": 2,
+      "name": "underweight_v8_vs_turbo",
+      "text": "Every rival ran monster turbos. Ken Tyrrell only had a tiny V8 — so his sole weapon was racing dangerously underweight.",
+      "sfx": "turbo_vs_v8_overtake"
+    },
+    {
+      "shot_id": 3,
+      "name": "scale_loophole_pitstop",
+      "text": "There was just one catch: every car had to hit 540 kilos on the post-race scale. So Tyrrell exploited a pit-stop loophole.",
+      "sfx": "scale_beep_pit_hose_lock"
+    },
+    {
+      "shot_id": 4,
+      "name": "chassis_bladder_blast",
+      "text": "Rules let teams top up cooling water mid-race. On the final stop, mechanics blasted 140 pounds of loose lead shot into a hidden rubber bladder.",
+      "sfx": "lead_pellet_blast_scale_pass"
+    },
+    {
+      "shot_id": 5,
+      "name": "detroit_vent_spill",
+      "text": "It worked — until Detroit, when high pressure blew lead pellets out the overflow vent, raining metal straight into rival pit boxes.",
+      "sfx": "vent_burst_pellet_rain"
+    },
+    {
+      "shot_id": 6,
+      "name": "fuel_twist_erased",
+      "text": "Worse still, lab tests found 27.5% illegal fuel in that water. The FIA didn't just strip Martin Brundle's podium — they erased Tyrrell's entire 1984 season.",
+      "sfx": "erased_tribunal_slam"
+    }
+  ]
+}

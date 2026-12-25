@@ -1,0 +1,68 @@
+{
+  "episode": "ep15_mclaren_mini_drs",
+  "title_candidate": "McLaren's $100K Self-Opening Wing",
+  "fps": 24,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "beat1_locked_wing",
+      "text": "This $15 million car opens its locked wing.",
+      "sfx": "f1_flyby_wing_flex"
+    },
+    {
+      "shot_id": 2,
+      "name": "beat2_drs_illegal",
+      "text": "In Formula 1, opening that flap outside passing zones is illegal.",
+      "sfx": "actuator_lock_beep"
+    },
+    {
+      "shot_id": 3,
+      "name": "beat3_baku_chase",
+      "text": "Yet in Baku, Ferrari opened DRS—and still couldn't pass McLaren.",
+      "sfx": "twin_f1_straight_roar"
+    },
+    {
+      "shot_id": 4,
+      "name": "beat4_static_test",
+      "text": "In the garage, McLaren's wing passed hundred-kilo load tests solid.",
+      "sfx": "hydraulic_ram_clunk_pass"
+    },
+    {
+      "shot_id": 5,
+      "name": "beat5_onboard_catch",
+      "text": "Until onboard cameras caught what happened at top speed.",
+      "sfx": "onboard_shutter_wind_ramp"
+    },
+    {
+      "shot_id": 6,
+      "name": "beat6_carbon_weave",
+      "text": "McLaren angled the carbon weave—rigid under rams, flexible in wind.",
+      "sfx": "carbon_cutaway_slice_hum"
+    },
+    {
+      "shot_id": 7,
+      "name": "beat7_mini_drs_gap",
+      "text": "At full blast, outer corners twisted open a secret gap.",
+      "sfx": "aero_slot_whoosh_open"
+    },
+    {
+      "shot_id": 8,
+      "name": "beat8_braking_snap",
+      "text": "Drag vanished for free speed—then snapped shut under braking.",
+      "sfx": "brake_screech_flap_snap"
+    },
+    {
+      "shot_id": 9,
+      "name": "beat9_title_14pts",
+      "text": "Rivals protested too late. McLaren kept Baku—and the championship by fourteen points.",
+      "sfx": "chequered_engine_surge"
+    },
+    {
+      "shot_id": 10,
+      "name": "beat10_camera_police",
+      "text": "It beat every lab test—forcing F1 to police wings with cameras.",
+      "sfx": "camera_tally_shutter_drop"
+    }
+  ]
+}

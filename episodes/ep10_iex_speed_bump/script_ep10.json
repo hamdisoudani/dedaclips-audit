@@ -1,0 +1,44 @@
+{
+  "episode": "ep10_iex_speed_bump",
+  "title_candidate": "38 Miles of Cable Beat Wall Street",
+  "fps": 24,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "hook_cable_box",
+      "text": "Inside a New Jersey warehouse sits 38 miles of coiled cable in a metal box, and it costs Wall Street billionaires millions.",
+      "sfx": "cable_box_zap"
+    },
+    {
+      "shot_id": 2,
+      "name": "mountain_tunnel_300m",
+      "text": "In 2010, trading firms spent three hundred million dollars blasting tunnels through mountains just to shave three milliseconds off their stock market cables.",
+      "sfx": "mountain_blast"
+    },
+    {
+      "shot_id": 3,
+      "name": "hft_bot_frontrun",
+      "text": "The second you click buy, ultra fast bots spot your order, race ahead to rival exchanges, grab the shares first, and flip them back higher.",
+      "sfx": "bot_click_whoosh"
+    },
+    {
+      "shot_id": 4,
+      "name": "iex_orange_coil",
+      "text": "So a rebel exchange called IEX coiled 38 miles of cheap orange cable inside one rack, creating a tiny 350 microsecond speed bump.",
+      "sfx": "coil_speedbump"
+    },
+    {
+      "shot_id": 5,
+      "name": "wallstreet_vs_sec",
+      "text": "That split second delay broke every front running bot overnight. Furious Wall Street banks begged regulators to ban it, and the SEC approved it anyway.",
+      "sfx": "gavel_approve"
+    },
+    {
+      "shot_id": 6,
+      "name": "extension_cord_zinger",
+      "text": "Wall Street spent three hundred million dollars trying to outrun light, and got beaten by a glorified extension cord.",
+      "sfx": "zinger_cord_ding"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "episode": "ep18_tesla_door_ban",
+  "title_candidate": "Why $40K Tesla Doors Got Banned",
+  "fps": 24,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voice_rate": "+6%",
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "beat1_hook_hidden_exit",
+      "text": "This $40K Tesla door hides its exit.",
+      "sfx": "ev_latch_dead_click",
+      "pause_after_ms": 90
+    },
+    {
+      "shot_id": 2,
+      "name": "beat2_flush_12v_power",
+      "text": "Its sleek flush handle and inside button run on low-voltage battery power.",
+      "sfx": "electric_servo_hum",
+      "pause_after_ms": 90
+    },
+    {
+      "shot_id": 3,
+      "name": "beat3_crash_power_loss",
+      "text": "When a crash kills that battery, panicked parents and rescuers pull—and nothing moves.",
+      "sfx": "power_cut_handle_clack",
+      "pause_after_ms": 220
+    },
+    {
+      "shot_id": 4,
+      "name": "beat4_front_manual_lever",
+      "text": "In the front, a manual lever sits right beside your switches.",
+      "sfx": "mechanical_lever_snap",
+      "pause_after_ms": 140
+    },
+    {
+      "shot_id": 5,
+      "name": "beat5_rear_rubber_mat",
+      "text": "In the back? A hidden cable lies buried under a rubber mat inside the pocket.",
+      "sfx": "mat_peel_cable_pull",
+      "pause_after_ms": 180
+    },
+    {
+      "shot_id": 6,
+      "name": "beat6_china_record_recall",
+      "text": "In August, China triggered its biggest recall ever—nearly three million Teslas.",
+      "sfx": "recall_alert_stamp",
+      "pause_after_ms": 120
+    },
+    {
+      "shot_id": 7,
+      "name": "beat7_stickers_and_ota",
+      "text": "The fix? Warning stickers pointing inside, plus software that drops the windows.",
+      "sfx": "window_drop_whir",
+      "pause_after_ms": 200
+    },
+    {
+      "shot_id": 8,
+      "name": "beat8_nhtsa_jan1_ban",
+      "text": "The U.S. opened safety probes—and China's ban hits January first.",
+      "sfx": "gavel_ban_thud",
+      "pause_after_ms": 240
+    },
+    {
+      "shot_id": 9,
+      "name": "beat9_open_wound_close",
+      "text": "Everywhere else, that escape cable stays buried under the mat.",
+      "sfx": "sub_drop_latch_sting",
+      "pause_after_ms": 550
+    }
+  ]
+}

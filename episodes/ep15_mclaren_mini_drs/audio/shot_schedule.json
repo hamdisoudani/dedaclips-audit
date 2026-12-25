@@ -1,0 +1,133 @@
+{
+  "fps": 24,
+  "totalFrames": 804,
+  "durationSec": 33.5,
+  "whisperDevice": "cpu",
+  "wordCount": 105,
+  "firstWordStartSec": 0.0,
+  "beat1EndSec": 2.0833,
+  "pcmLeadSilenceMs": 0.0,
+  "pcmMaxSilenceMs": 70.0,
+  "ramSec": 12.321,
+  "ramBeat4LocalFrame": 66,
+  "weaveSec": 16.353,
+  "weaveBeat6LocalFrame": 10,
+  "gapOpenSec": 21.272,
+  "gapOpenBeat7LocalFrame": 39,
+  "brakeSec": 24.575,
+  "brakeBeat8LocalFrame": 42,
+  "forcingSec": 30.976,
+  "forcingBeat10LocalFrame": 29,
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "beat1_locked_wing",
+      "text": "This $15 million car opens its locked wing.",
+      "sfx": "f1_flyby_wing_flex",
+      "startFrame": 0,
+      "endFrame": 50,
+      "durationFrames": 50,
+      "startSec": 0.0,
+      "endSec": 2.0833
+    },
+    {
+      "shot_id": 2,
+      "name": "beat2_drs_illegal",
+      "text": "In Formula 1, opening that flap outside passing zones is illegal.",
+      "sfx": "actuator_lock_beep",
+      "startFrame": 50,
+      "endFrame": 141,
+      "durationFrames": 91,
+      "startSec": 2.0833,
+      "endSec": 5.875
+    },
+    {
+      "shot_id": 3,
+      "name": "beat3_baku_chase",
+      "text": "Yet in Baku, Ferrari opened DRS\u2014and still couldn't pass McLaren.",
+      "sfx": "twin_f1_straight_roar",
+      "startFrame": 141,
+      "endFrame": 231,
+      "durationFrames": 90,
+      "startSec": 5.875,
+      "endSec": 9.625
+    },
+    {
+      "shot_id": 4,
+      "name": "beat4_static_test",
+      "text": "In the garage, McLaren's wing passed hundred-kilo load tests solid.",
+      "sfx": "hydraulic_ram_clunk_pass",
+      "startFrame": 231,
+      "endFrame": 321,
+      "durationFrames": 90,
+      "startSec": 9.625,
+      "endSec": 13.375
+    },
+    {
+      "shot_id": 5,
+      "name": "beat5_onboard_catch",
+      "text": "Until onboard cameras caught what happened at top speed.",
+      "sfx": "onboard_shutter_wind_ramp",
+      "startFrame": 321,
+      "endFrame": 383,
+      "durationFrames": 62,
+      "startSec": 13.375,
+      "endSec": 15.9583
+    },
+    {
+      "shot_id": 6,
+      "name": "beat6_carbon_weave",
+      "text": "McLaren angled the carbon weave\u2014rigid under rams, flexible in wind.",
+      "sfx": "carbon_cutaway_slice_hum",
+      "startFrame": 383,
+      "endFrame": 473,
+      "durationFrames": 90,
+      "startSec": 15.9583,
+      "endSec": 19.7083
+    },
+    {
+      "shot_id": 7,
+      "name": "beat7_mini_drs_gap",
+      "text": "At full blast, outer corners twisted open a secret gap.",
+      "sfx": "aero_slot_whoosh_open",
+      "startFrame": 473,
+      "endFrame": 549,
+      "durationFrames": 76,
+      "startSec": 19.7083,
+      "endSec": 22.875
+    },
+    {
+      "shot_id": 8,
+      "name": "beat8_braking_snap",
+      "text": "Drag vanished for free speed\u2014then snapped shut under braking.",
+      "sfx": "brake_screech_flap_snap",
+      "startFrame": 549,
+      "endFrame": 625,
+      "durationFrames": 76,
+      "startSec": 22.875,
+      "endSec": 26.0417
+    },
+    {
+      "shot_id": 9,
+      "name": "beat9_title_14pts",
+      "text": "Rivals protested too late. McLaren kept Baku\u2014and the championship by fourteen points.",
+      "sfx": "chequered_engine_surge",
+      "startFrame": 625,
+      "endFrame": 715,
+      "durationFrames": 90,
+      "startSec": 26.0417,
+      "endSec": 29.7917
+    },
+    {
+      "shot_id": 10,
+      "name": "beat10_camera_police",
+      "text": "It beat every lab test\u2014forcing F1 to police wings with cameras.",
+      "sfx": "camera_tally_shutter_drop",
+      "startFrame": 715,
+      "endFrame": 804,
+      "durationFrames": 89,
+      "startSec": 29.7917,
+      "endSec": 33.5
+    }
+  ]
+}

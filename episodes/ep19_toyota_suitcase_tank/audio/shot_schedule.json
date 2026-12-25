@@ -1,0 +1,120 @@
+{
+  "fps": 24,
+  "totalFrames": 878,
+  "durationSec": 36.5833,
+  "whisperDevice": "cpu",
+  "wordCount": 104,
+  "firstWordStartSec": 0.0,
+  "beat1EndSec": 2.125,
+  "pcmLeadSilenceMs": 0.0,
+  "pcmMaxSilenceMs": 70.0,
+  "slideSec": 21.553,
+  "slideBeat6LocalFrame": 66,
+  "fillSec": 26.427,
+  "fillBeat7LocalFrame": 87,
+  "stampSec": 28.091,
+  "stampBeat8LocalFrame": 22,
+  "becauseSec": 33.614,
+  "becauseBeat9LocalFrame": 48,
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "beat1_hook_fuel_trunk",
+      "text": "This $10M Toyota's trunk was its gas tank.",
+      "sfx": "latch_carbon_reveal",
+      "startFrame": 0,
+      "endFrame": 51,
+      "durationFrames": 51,
+      "startSec": 0.0,
+      "endSec": 2.125
+    },
+    {
+      "shot_id": 2,
+      "name": "beat2_aco_suitcase_rule",
+      "text": "To race Le Mans GT1, every car had to fit a regulation suitcase.",
+      "sfx": "leather_thud_caliper",
+      "startFrame": 51,
+      "endFrame": 149,
+      "durationFrames": 98,
+      "startSec": 2.125,
+      "endSec": 6.2083
+    },
+    {
+      "shot_id": 3,
+      "name": "beat3_rivals_aero_penalty",
+      "text": "Rivals wasted aerodynamics carving real trunks into their supercars.",
+      "sfx": "wind_tunnel_aero",
+      "startFrame": 149,
+      "endFrame": 256,
+      "durationFrames": 107,
+      "startSec": 6.2083,
+      "endSec": 10.6667
+    },
+    {
+      "shot_id": 4,
+      "name": "beat4_toyota_zero_trunk",
+      "text": "Toyota built a 200-mile-an-hour prototype with zero trunk space.",
+      "sfx": "v8_turbo_sweep",
+      "startFrame": 256,
+      "endFrame": 361,
+      "durationFrames": 105,
+      "startSec": 10.6667,
+      "endSec": 15.0417
+    },
+    {
+      "shot_id": 5,
+      "name": "beat5_inspection_day",
+      "text": "On inspection day, officials walked up holding the suitcase\u2014ready to ban them.",
+      "sfx": "hatch_unlatch_hiss",
+      "startFrame": 361,
+      "endFrame": 452,
+      "durationFrames": 91,
+      "startSec": 15.0417,
+      "endSec": 18.8333
+    },
+    {
+      "shot_id": 6,
+      "name": "beat6_slide_into_fuel_bay",
+      "text": "Engineers opened the empty 90-liter fuel tank\u2014and slid it straight inside.",
+      "sfx": "tank_slide_lock",
+      "startFrame": 452,
+      "endFrame": 548,
+      "durationFrames": 96,
+      "startSec": 18.8333,
+      "endSec": 22.8333
+    },
+    {
+      "shot_id": 7,
+      "name": "beat7_rulebook_wording_fill",
+      "text": "The rulebook demanded suitcase space. It never said that space couldn't hold gas.",
+      "sfx": "fuel_nozzle_surge",
+      "startFrame": 548,
+      "endFrame": 653,
+      "durationFrames": 105,
+      "startSec": 22.8333,
+      "endSec": 27.2083
+    },
+    {
+      "shot_id": 8,
+      "name": "beat8_stamped_legal_track",
+      "text": "Stunned officials stamped it legal\u2014and Toyota outran every rival on track.",
+      "sfx": "stamp_and_launch",
+      "startFrame": 653,
+      "endFrame": 760,
+      "durationFrames": 107,
+      "startSec": 27.2083,
+      "endSec": 31.6667
+    },
+    {
+      "shot_id": 9,
+      "name": "beat9_gt1_killed_punchline",
+      "text": "They killed the entire GT1 class next year\u2014because Toyota packed gasoline instead of clothes.",
+      "sfx": "gavel_sting_tail",
+      "startFrame": 760,
+      "endFrame": 878,
+      "durationFrames": 118,
+      "startSec": 31.6667,
+      "endSec": 36.5833
+    }
+  ]
+}

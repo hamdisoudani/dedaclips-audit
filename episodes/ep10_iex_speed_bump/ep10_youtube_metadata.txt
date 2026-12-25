@@ -1,0 +1,43 @@
+========================================================================
+@JustDedaClips — EPISODE 10: 38 MILES OF CABLE BEAT WALL STREET (IEX)
+Copy-Paste YouTube Shorts Upload Metadata
+========================================================================
+
+[TITLE] (34 chars — mobile-shelf safe <= 36 chars, non-spoiler)
+38 Miles of Cable Beat Wall Street
+
+(Optional A/B alternates:)
+- How 38 Miles of Cable Beat Bots (31 chars)
+- Why a Stock Market Hides 38m Wire (33 chars)
+
+------------------------------------------------------------------------
+
+[DESCRIPTION]
+Inside a New Jersey warehouse sits a metal box packed with 38 miles of coiled orange fiber-optic cable—and it legally costs high-frequency Wall Street traders millions.
+
+How did a tiny 350-microsecond physical speed bump defeat $300 million worth of mountain-blasting super-cables? Watch until the end to see what happened when Wall Street tried to get it banned.
+
+#shorts #finance #engineering #wallstreet #loophole #dedaclips
+
+------------------------------------------------------------------------
+
+[YOUTUBE TAGS] (375 chars / 500 max — paste directly into Studio Tags box)
+iex speed bump, 38 miles fiber optic cable, wall street loophole, high frequency trading explained, flash boys iex, stock market speed bump, 350 microsecond delay, spread networks 300 million, stock exchange engineering, clever loopholes, finance history, wall street bots, trading algorithms, clever engineering, short documentary, youtube shorts finance, dedaclips, justdedaclips, sec 2016 iex
+
+------------------------------------------------------------------------
+
+[PINNED COMMENT] (Post & Pin immediately on Public publish — 0:36 replay anchor)
+0:36 — Should regulators slow down trading bots, or is faster always fair? 👇
+
+------------------------------------------------------------------------
+
+[YOUTUBE STUDIO SETTINGS]
+- Video file: ep10_upload_ready.mp4 (1080x1920, 24fps, bt709, -13.90 LUFS, scrubbed metadata)
+- Custom Thumbnail: ep10_thumbnail_1080x1920.jpg (1080x1920, sRGB, scrubbed metadata)
+- Audience: Not made for kids
+- Altered content: No (stylized 2D comic motion graphics)
+- Language: English (United States)
+- Category: Science & Technology
+- Automatic dubbing: ON
+- Upload workflow: Mobile App Unlisted over clean Topnet Wi-Fi (VPN/GoLogin/GPS OFF) -> Chrome Studio attach thumbnail + metadata -> Public + Pin comment
+========================================================================

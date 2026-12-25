@@ -1,0 +1,129 @@
+{
+  "episode": "ep17_ferrari_fuel_sensor",
+  "fps": 24,
+  "total_frames": 827,
+  "total_sec": 34.4583,
+  "max_internal_silence_ms": 118.2,
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "beat1_ferrari_hook",
+      "text": "This $15 million Ferrari beat F1's fuel sensor.",
+      "sfx": "f1_flyby_xray_snap",
+      "start_frame": 0,
+      "end_frame": 65,
+      "duration_frames": 65,
+      "start_sec": 0.0,
+      "end_sec": 2.7083,
+      "duration_sec": 2.7083
+    },
+    {
+      "shot_id": 2,
+      "name": "beat2_100kg_cap",
+      "text": "Formula One caps fuel flow at exactly one hundred kilos per hour.",
+      "sfx": "sensor_ping_steady",
+      "start_frame": 65,
+      "end_frame": 148,
+      "duration_frames": 83,
+      "start_sec": 2.7083,
+      "end_sec": 6.1667,
+      "duration_sec": 3.4583
+    },
+    {
+      "shot_id": 3,
+      "name": "beat3_50hp_surge",
+      "text": "Yet Ferrari blasted down straights fifty horsepower faster than every rival.",
+      "sfx": "twin_f1_straight_pass",
+      "start_frame": 148,
+      "end_frame": 233,
+      "duration_frames": 85,
+      "start_sec": 6.1667,
+      "end_sec": 9.7083,
+      "duration_sec": 3.5417
+    },
+    {
+      "shot_id": 4,
+      "name": "beat4_legal_readings",
+      "text": "Inspectors checked the live telemetry. Every reading stayed one hundred percent legal.",
+      "sfx": "telemetry_green_beeps",
+      "start_frame": 233,
+      "end_frame": 320,
+      "duration_frames": 87,
+      "start_sec": 9.7083,
+      "end_sec": 13.3333,
+      "duration_sec": 3.625
+    },
+    {
+      "shot_id": 5,
+      "name": "beat5_strobe_sensor",
+      "text": "Until rivals realized how the sensor actually checks fuel\u2014like a strobe light.",
+      "sfx": "ultrasonic_strobe_ticks",
+      "start_frame": 320,
+      "end_frame": 402,
+      "duration_frames": 82,
+      "start_sec": 13.3333,
+      "end_sec": 16.75,
+      "duration_sec": 3.4167
+    },
+    {
+      "shot_id": 6,
+      "name": "beat6_pulse_between",
+      "text": "They suspected Ferrari pulsed huge fuel spikes in the dark gaps between blinks.",
+      "sfx": "fuel_pulse_surge",
+      "start_frame": 402,
+      "end_frame": 491,
+      "duration_frames": 89,
+      "start_sec": 16.75,
+      "end_sec": 20.4583,
+      "duration_sec": 3.7083
+    },
+    {
+      "shot_id": 7,
+      "name": "beat7_austin_clampdown",
+      "text": "Before Austin, the FIA tightened the rules. Overnight, Ferrari's mystery speed vanished.",
+      "sfx": "directive_slam_drop",
+      "start_frame": 491,
+      "end_frame": 589,
+      "duration_frames": 98,
+      "start_sec": 20.4583,
+      "end_sec": 24.5417,
+      "duration_sec": 4.0833
+    },
+    {
+      "shot_id": 8,
+      "name": "beat8_verstappen_quote",
+      "text": "Max Verstappen didn't hold back: 'That's what happens when you stop cheating.'",
+      "sfx": "interview_cut_pop",
+      "start_frame": 589,
+      "end_frame": 656,
+      "duration_frames": 67,
+      "start_sec": 24.5417,
+      "end_sec": 27.3333,
+      "duration_sec": 2.7917
+    },
+    {
+      "shot_id": 9,
+      "name": "beat9_secret_deal",
+      "text": "Instead of a ban, the FIA signed a secret deal\u2014and added a second sensor.",
+      "sfx": "second_sensor_clamp",
+      "start_frame": 656,
+      "end_frame": 748,
+      "duration_frames": 92,
+      "start_sec": 27.3333,
+      "end_sec": 31.1667,
+      "duration_sec": 3.8333
+    },
+    {
+      "shot_id": 10,
+      "name": "beat10_coverup_verdict",
+      "text": "The FIA still hides what they found. Clever loophole\u2014or Ferrari cover-up?",
+      "sfx": "bass_drop_verdict",
+      "start_frame": 748,
+      "end_frame": 827,
+      "duration_frames": 79,
+      "start_sec": 31.1667,
+      "end_sec": 34.4583,
+      "duration_sec": 3.2917
+    }
+  ]
+}

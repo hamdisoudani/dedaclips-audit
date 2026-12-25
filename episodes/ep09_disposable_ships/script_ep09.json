@@ -1,0 +1,44 @@
+{
+  "episode": "ep09_disposable_ships",
+  "title_candidate": "Why They Destroyed Brand-New Ships",
+  "fps": 24,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "hook_crowbar_ship",
+      "text": "Merchants once built the biggest wooden ship on Earth for one single trip, just to rip it apart with crowbars the second it docked.",
+      "sfx": "crowbar_splinter"
+    },
+    {
+      "shot_id": 2,
+      "name": "tax_trap_customs",
+      "text": "In the 1820s, Britain slapped massive import taxes on lumber. Cargo logs paid a fortune at customs, except finished ships entered British ports completely tax-free.",
+      "sfx": "tax_stamp_coins"
+    },
+    {
+      "shot_id": 3,
+      "name": "columbus_loophole_build",
+      "text": "So a shipbuilder in Quebec nailed together a 300-foot floating pile of solid timber called the Columbus, packed thousands more logs inside, and sailed to London.",
+      "sfx": "timber_build_whoosh"
+    },
+    {
+      "shot_id": 4,
+      "name": "greed_storm_sinking",
+      "text": "The plan was to dismantle the whole boat into tax-free wood. Instead, greedy owners sailed it back for round two, and an Atlantic storm sank it.",
+      "sfx": "storm_thunder_crack"
+    },
+    {
+      "shot_id": 5,
+      "name": "baron_of_renfrew_crash",
+      "text": "So they built an even bigger 5,000-ton sequel, the Baron of Renfrew, which crashed off England and washed free lumber all the way to France.",
+      "sfx": "shipwreck_crash"
+    },
+    {
+      "shot_id": 6,
+      "name": "mic_drop_zinger",
+      "text": "Britain slammed the loophole shut, proving one thing: tax every plank of wood, and someone will just nail sails onto the planks.",
+      "sfx": "zinger_sail_ding"
+    }
+  ]
+}

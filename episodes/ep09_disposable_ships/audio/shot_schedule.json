@@ -1,0 +1,76 @@
+{
+  "fps": 24,
+  "totalFrames": 1050,
+  "durationSec": 43.75,
+  "whisperDevice": "cpu",
+  "wordCount": 148,
+  "firstWordStartSec": 0.0,
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "hook_crowbar_ship",
+      "text": "Merchants once built the biggest wooden ship on Earth for one single trip, just to rip it apart with crowbars the second it docked.",
+      "sfx": "crowbar_splinter",
+      "startFrame": 0,
+      "endFrame": 143,
+      "durationFrames": 143,
+      "startSec": 0.0,
+      "endSec": 5.9583
+    },
+    {
+      "shot_id": 2,
+      "name": "tax_trap_customs",
+      "text": "In the 1820s, Britain slapped massive import taxes on lumber. Cargo logs paid a fortune at customs, except finished ships entered British ports completely tax-free.",
+      "sfx": "tax_stamp_coins",
+      "startFrame": 143,
+      "endFrame": 338,
+      "durationFrames": 195,
+      "startSec": 5.9583,
+      "endSec": 14.0833
+    },
+    {
+      "shot_id": 3,
+      "name": "columbus_loophole_build",
+      "text": "So a shipbuilder in Quebec nailed together a 300-foot floating pile of solid timber called the Columbus, packed thousands more logs inside, and sailed to London.",
+      "sfx": "timber_build_whoosh",
+      "startFrame": 338,
+      "endFrame": 551,
+      "durationFrames": 213,
+      "startSec": 14.0833,
+      "endSec": 22.9583
+    },
+    {
+      "shot_id": 4,
+      "name": "greed_storm_sinking",
+      "text": "The plan was to dismantle the whole boat into tax-free wood. Instead, greedy owners sailed it back for round two, and an Atlantic storm sank it.",
+      "sfx": "storm_thunder_crack",
+      "startFrame": 551,
+      "endFrame": 724,
+      "durationFrames": 173,
+      "startSec": 22.9583,
+      "endSec": 30.1667
+    },
+    {
+      "shot_id": 5,
+      "name": "baron_of_renfrew_crash",
+      "text": "So they built an even bigger 5,000-ton sequel, the Baron of Renfrew, which crashed off England and washed free lumber all the way to France.",
+      "sfx": "shipwreck_crash",
+      "startFrame": 724,
+      "endFrame": 893,
+      "durationFrames": 169,
+      "startSec": 30.1667,
+      "endSec": 37.2083
+    },
+    {
+      "shot_id": 6,
+      "name": "mic_drop_zinger",
+      "text": "Britain slammed the loophole shut, proving one thing: tax every plank of wood, and someone will just nail sails onto the planks.",
+      "sfx": "zinger_sail_ding",
+      "startFrame": 893,
+      "endFrame": 1050,
+      "durationFrames": 157,
+      "startSec": 37.2083,
+      "endSec": 43.75
+    }
+  ]
+}

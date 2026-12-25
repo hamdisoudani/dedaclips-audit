@@ -1,0 +1,44 @@
+{
+  "episode": "ep14_exhaust_flap_loophole",
+  "title_candidate": "Why One Exhaust Pipe Hides a Door",
+  "fps": 24,
+  "voice": "en-US-BrianMultilingualNeural",
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "hook_soot_vs_spotless",
+      "text": "One sports car pipe turns pitch-black — the pipe beside it stays spotless.",
+      "sfx": "cold_idle_cutaway_sizzle"
+    },
+    {
+      "shot_id": 2,
+      "name": "cold_steam_fake_prop",
+      "text": "Stand behind one on a cold morning and steam only pours from one side. People laugh, assuming that clean pipe is a fake prop.",
+      "sfx": "cold_steam_wrench_tap_xray"
+    },
+    {
+      "shot_id": 3,
+      "name": "trace_inward_trapdoor",
+      "text": "Until you trace that cold pipe inward — and hit a motorized trapdoor.",
+      "sfx": "cnc_zip_deadbolt_clunk"
+    },
+    {
+      "shot_id": 4,
+      "name": "noise_test_ecu_wire",
+      "text": "You see, government noise tests clock cars at thirty-one miles an hour. So automakers wired that door to the computer:",
+      "sfx": "passby_mic_beep_canbus"
+    },
+    {
+      "shot_id": 5,
+      "name": "slam_shut_blast_open",
+      "text": "at test speed it slams shut to whisper past the mic — then blasts wide open.",
+      "sfx": "brass_clang_muffle_to_roar"
+    },
+    {
+      "shot_id": 6,
+      "name": "fuse_pull_loop_payoff",
+      "text": "Regulators tightened the law to keep flaps shut — so owners tap Sport, pull one trunk fuse, and freeze it open for free. Leave that fuse in, and",
+      "sfx": "sport_click_fuse_pull_loop"
+    }
+  ]
+}

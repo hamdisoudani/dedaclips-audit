@@ -1,0 +1,86 @@
+{
+  "fps": 24,
+  "totalFrames": 1112,
+  "durationSec": 46.3333,
+  "whisperDevice": "cpu",
+  "wordCount": 138,
+  "firstWordStartSec": 0.0,
+  "cutOpenSec": 5.14,
+  "cutOpenShot1LocalFrame": 124,
+  "scaleSec": 17.2,
+  "scaleShot3LocalFrame": 51,
+  "blastSec": 25.1,
+  "blastShot4LocalFrame": 87,
+  "blewSec": 31.38,
+  "blewShot5LocalFrame": 52,
+  "erasedSec": 43.52,
+  "erasedShot6LocalFrame": 172,
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "hook_detroit_paradox",
+      "text": "In 1984, an F1 underdog finished under a second from winning Detroit \u2014 until inspectors cut open their water tank and found 140 pounds of lead.",
+      "sfx": "f1_flyby_cut_open_spill",
+      "startFrame": 0,
+      "endFrame": 206,
+      "durationFrames": 206,
+      "startSec": 0.0,
+      "endSec": 8.5833
+    },
+    {
+      "shot_id": 2,
+      "name": "underweight_v8_vs_turbo",
+      "text": "Every rival ran monster turbos. Ken Tyrrell only had a tiny V8 \u2014 so his sole weapon was racing dangerously underweight.",
+      "sfx": "turbo_vs_v8_overtake",
+      "startFrame": 206,
+      "endFrame": 363,
+      "durationFrames": 157,
+      "startSec": 8.5833,
+      "endSec": 15.125
+    },
+    {
+      "shot_id": 3,
+      "name": "scale_loophole_pitstop",
+      "text": "There was just one catch: every car had to hit 540 kilos on the post-race scale. So Tyrrell exploited a pit-stop loophole.",
+      "sfx": "scale_beep_pit_hose_lock",
+      "startFrame": 363,
+      "endFrame": 516,
+      "durationFrames": 153,
+      "startSec": 15.125,
+      "endSec": 21.5
+    },
+    {
+      "shot_id": 4,
+      "name": "chassis_bladder_blast",
+      "text": "Rules let teams top up cooling water mid-race. On the final stop, mechanics blasted 140 pounds of loose lead shot into a hidden rubber bladder.",
+      "sfx": "lead_pellet_blast_scale_pass",
+      "startFrame": 516,
+      "endFrame": 702,
+      "durationFrames": 186,
+      "startSec": 21.5,
+      "endSec": 29.25
+    },
+    {
+      "shot_id": 5,
+      "name": "detroit_vent_spill",
+      "text": "It worked \u2014 until Detroit, when high pressure blew lead pellets out the overflow vent, raining metal straight into rival pit boxes.",
+      "sfx": "vent_burst_pellet_rain",
+      "startFrame": 702,
+      "endFrame": 873,
+      "durationFrames": 171,
+      "startSec": 29.25,
+      "endSec": 36.375
+    },
+    {
+      "shot_id": 6,
+      "name": "fuel_twist_erased",
+      "text": "Worse still, lab tests found 27.5% illegal fuel in that water. The FIA didn't just strip Martin Brundle's podium \u2014 they erased Tyrrell's entire 1984 season.",
+      "sfx": "erased_tribunal_slam",
+      "startFrame": 873,
+      "endFrame": 1112,
+      "durationFrames": 239,
+      "startSec": 36.375,
+      "endSec": 46.3333
+    }
+  ]
+}

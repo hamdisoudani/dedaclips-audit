@@ -1,0 +1,44 @@
+{
+  "episode": "ep12_mclaren_third_pedal",
+  "title_candidate": "McLaren's $60 Secret Third Pedal",
+  "fps": 24,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "hook_60dollar_pedal",
+      "text": "A sixty-dollar secret third pedal gave McLaren half a second per lap, until one photographer spotted a glowing rear brake.",
+      "sfx": "f1_flyby_pedal_click"
+    },
+    {
+      "shot_id": 2,
+      "name": "cornering_physics",
+      "text": "In 1997, Formula One cars had two pedals: gas and brake. Take a corner too fast, and the nose slid wide.",
+      "sfx": "tire_scrub_whoosh"
+    },
+    {
+      "shot_id": 3,
+      "name": "fiddle_brake_mechanism",
+      "text": "So McLaren hid a third pedal in the cockpit, wired to one rear brake. Tapping it mid-corner pivoted the car like a tank.",
+      "sfx": "pedal_tap_hydraulic_sizzle"
+    },
+    {
+      "shot_id": 4,
+      "name": "photographer_catch",
+      "text": "Nobody knew for months, until photographer Darren Heath saw their rear disc glowing red-hot while accelerating, then photographed straight inside the cockpit.",
+      "sfx": "dslr_shutter_zoom"
+    },
+    {
+      "shot_id": 5,
+      "name": "ferrari_protest_ban",
+      "text": "Ferrari protested nonstop, calling it illegal four-wheel steering, until officials finally banned the sixty-dollar pedal in 1998.",
+      "sfx": "protest_gavel_ban"
+    },
+    {
+      "shot_id": 6,
+      "name": "championship_zinger",
+      "text": "Even without the secret pedal, McLaren still crushed Ferrari and won both world championships anyway.",
+      "sfx": "victory_zinger_ding"
+    }
+  ]
+}

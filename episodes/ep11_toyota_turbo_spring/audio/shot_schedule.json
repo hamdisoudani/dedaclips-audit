@@ -1,0 +1,76 @@
+{
+  "fps": 24,
+  "totalFrames": 1136,
+  "durationSec": 47.3333,
+  "whisperDevice": "cpu",
+  "wordCount": 143,
+  "firstWordStartSec": 0.0,
+  "shots": [
+    {
+      "shot_id": 1,
+      "name": "hook_5dollar_spring",
+      "text": "A five-dollar steel spring secretly added fifty horsepower to a million-dollar rally car, and vanished the exact second inspectors unscrewed one bolt.",
+      "sfx": "turbo_spool_snap",
+      "startFrame": 0,
+      "endFrame": 191,
+      "durationFrames": 191,
+      "startSec": 0.0,
+      "endSec": 7.9583
+    },
+    {
+      "shot_id": 2,
+      "name": "fia_34mm_restrictor",
+      "text": "In 1995, racing officials forced every rally turbo to breathe through a tiny 34 millimeter metal ring, choking engines down to 300 horsepower.",
+      "sfx": "metal_clamp_lock",
+      "startFrame": 191,
+      "endFrame": 395,
+      "durationFrames": 204,
+      "startSec": 7.9583,
+      "endSec": 16.4583
+    },
+    {
+      "shot_id": 3,
+      "name": "hidden_5mm_bypass",
+      "text": "Toyota's new Celica was too heavy to win, so engineers hid polished springs inside the intake hose. Under full boost, the ring slid 5 millimeters back.",
+      "sfx": "boost_whoosh_slide",
+      "startFrame": 395,
+      "endFrame": 607,
+      "durationFrames": 212,
+      "startSec": 16.4583,
+      "endSec": 25.2917
+    },
+    {
+      "shot_id": 4,
+      "name": "vanishing_cheat",
+      "text": "That hidden gap sucked in 25 percent more air for 50 free horsepower. The instant inspectors loosened the clamp, the springs snapped it flush and completely invisible.",
+      "sfx": "wrench_spring_snap",
+      "startFrame": 607,
+      "endFrame": 825,
+      "durationFrames": 218,
+      "startSec": 25.2917,
+      "endSec": 34.375
+    },
+    {
+      "shot_id": 5,
+      "name": "catalunya_caught_ban",
+      "text": "They fooled scrutineers across entire countries until officials caught the trick in Spain, stripped every championship point, and banned Toyota for a full year.",
+      "sfx": "gavel_ban_thud",
+      "startFrame": 825,
+      "endFrame": 1008,
+      "durationFrames": 183,
+      "startSec": 34.375,
+      "endSec": 42.0
+    },
+    {
+      "shot_id": 6,
+      "name": "mosley_zinger",
+      "text": "Even the racing president who banned them called it the most brilliant piece of engineering he had seen in 30 years.",
+      "sfx": "zinger_turbo_ding",
+      "startFrame": 1008,
+      "endFrame": 1136,
+      "durationFrames": 128,
+      "startSec": 42.0,
+      "endSec": 47.3333
+    }
+  ]
+}
